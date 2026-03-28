@@ -7,6 +7,9 @@ import {
 	newUser,
 } from "../controllers/usersControle.js";
 const router = express.Router();
+import auth from "../middleware/auth.js";
+
+
 
 // get all users
 

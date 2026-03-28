@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Login</title>
+</head>
+
+
+<body>
+	<h1>login</h1>
+	<form action="" method="POST">
+		<label for="username">Username</label>
+		<input id="username" name="username" placeholder="username" type="text" />
+		<label for="password">Password</label>
+		<input id="password" name="password" type="password" />
+		<button type="submit">login</button>
+	</form>
+
+	<!-- <script>
+		document.getElementById('loginForm').addEventListener('submit', async (e) => {
+			e.preventDefault();
+
+			const formData = new FormData(e.target);
+
+			const data = {
+				username: formData.get('username'),
+				password: formData.get('password')
+			};
+
+			const res = await fetch('http://localhost:8080/login', {
+				method: 'POST',
+				headers: {
+					'Content-Type': 'application/json'
+				},
+				body: JSON.stringify(data)
+			});
+
+			const result = await res.json();
+
+			// Save token
+			localStorage.setItem('token', result.token);
+
+			alert('login successful');
+		});
+	</script> -->
+</body>
+
+</html>
